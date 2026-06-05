@@ -1,0 +1,14 @@
+# dbt_project/profiles.yml
+dbt_project: # Tên này phải trùng với tên trong file dbt_project.yml
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      # Đường dẫn tới file key nằm trong container khi ta mount thư mục vào
+      keyfile: /app/credentials/gcp-key.json 
+      project: boreal-foundry-421508 # THAY BẰNG PROJECT_ID CHÍNH XÁC CỦA BẠN TRÊN GCP
+      dataset: dbt_analytics        # Tên dataset chứa các bảng biến đổi sau này của dbt
+      threads: 4
+      timeout_seconds: 300
+      location: US
