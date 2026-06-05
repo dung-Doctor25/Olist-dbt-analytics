@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw_olist
+    database: boreal-foundry-421508 # THAY BẰNG PROJECT_ID CỦA BẠN
+    schema: raw_olist
+    tables:
+      - name: olist_orders_dataset
+      - name: olist_customers_dataset
+      - name: olist_order_items_dataset
+      - name: olist_products_dataset
+      - name: product_category_name_translation
